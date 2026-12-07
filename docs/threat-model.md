@@ -351,7 +351,7 @@ Combined with persistent memory (SOUL.md, MEMORY.md), these create compounding r
 - [Huntress: Fake OpenClaw Installers — GhostSocks + Vidar](https://www.huntress.com/blog/openclaw-github-ghostsocks-infostealer) (Mar 4)
 - [BleepingComputer: Bing AI Promoted Fake Installers](https://www.bleepingcomputer.com/news/security/bing-ai-promoted-fake-openclaw-github-repo-pushing-info-stealing-malware/)
 - [Malwarebytes: Beware Fake OpenClaw Installers](https://www.malwarebytes.com/blog/news/2026/03/beware-of-fake-openclaw-installers-even-if-bing-points-you-to-github)
-- [MintMCP: Every OpenClaw CVE Explained](https://www.mintmcp.com/blog/openclaw-cve-explained)
+- [Mintive (formerly MintMCP): Every OpenClaw CVE Explained](https://mintive.com/blog/openclaw-cve-explained)
 - [GHSA-4rqq: Incomplete SSRF Blocking](https://advisories.gitlab.com/pkg/npm/openclaw/GHSA-4rqq-w8v4-7p47/)
 - [GHSA-9mph: Avatar Symlink Traversal](https://advisories.gitlab.com/pkg/npm/openclaw/GHSA-9mph-4f7v-fmvh/)
 - [GHSA-vjp8: Cross-Account DM Pairing Bypass](https://advisories.gitlab.com/pkg/npm/openclaw/GHSA-vjp8-wprm-2jw9/)

@@ -1710,7 +1710,7 @@ This project's detection patterns are built from published security research:
 | [CVE-2026-29609](https://www.redpacketsecurity.com/cve-alert-cve-2026-29609-openclaw-openclaw/) | fetchWithGuard Memory DoS (CVSS 7.5) | Memory exhaustion via oversized responses |
 | [Huntress](https://www.huntress.com/blog/openclaw-github-ghostsocks-infostealer) | Fake OpenClaw Installers (Mar 4) | GhostSocks + Vidar via Stealth Packer, Bing AI search poisoning |
 | [BleepingComputer](https://www.bleepingcomputer.com/news/security/bing-ai-promoted-fake-openclaw-github-repo-pushing-info-stealing-malware/) | Bing AI Promoted Fake Installers | Search engine poisoning distributing malware via GitHub |
-| [MintMCP](https://www.mintmcp.com/blog/openclaw-cve-explained) | Every OpenClaw CVE Explained | Comprehensive CVE reference for enterprise teams |
+| [Mintive (formerly MintMCP)](https://mintive.com/blog/openclaw-cve-explained) | Every OpenClaw CVE Explained | Comprehensive CVE reference for enterprise teams |
 | [jgamblin/OpenClawCVEs](https://github.com/jgamblin/OpenClawCVEs/) | OpenClaw CVE Tracker | Community-maintained CVE tracking repository |
 | [Check Point](https://research.checkpoint.com/2026/rce-and-api-token-exfiltration-through-claude-code-project-files-cve-2025-59536/) | Claude Code MCP Flaws | RCE and API key exfiltration via MCP/hooks config |
 | [Socket](https://socket.dev/blog/sandworm-mode-npm-worm-ai-toolchain-poisoning) | SANDWORM_MODE npm Worm (Feb 20) | 19 typosquatted npm packages carrying MCP worm malware |
