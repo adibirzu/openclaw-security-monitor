@@ -19,7 +19,7 @@ This repository participates in harness-library canary enrollment at pin `ccb245
 - Apply `principle-aerospace-rigor` to all new and modified code, tests, and documentation.
 - Keep technical prose short, active, and literal.
 - Keep changed functions under 60 lines, bound loops, check return values, and keep changed lines warning-free.
-- Run `tools/checks/aerospace-rigor-diff.py --base origin/main --mode advisory` from the pinned `harness-library` checkout before committing.
+- From this repository root, run `<harness-library>/tools/checks/aerospace-rigor-diff.py --base origin/main --mode advisory` using the pinned `harness-library` checkout before committing.
 - Never rewrite unrelated legacy scripts during targeted changes.
 
 ## Harness (harness-library contract v1)
