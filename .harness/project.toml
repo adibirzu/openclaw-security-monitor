@@ -1,0 +1,45 @@
+# .harness/project.toml: harness-library consumption contract v1.
+# See docs/CONSUMING.md in harness-library. Written once by tools/hl-adopt.sh and then owned
+# by the project: edit it through the project's normal PR flow. Never put secrets here.
+
+# Contract version this file follows.
+contract = "v1"
+
+# Project slug: lowercase, matches overlays/<project>/ in harness-library and the
+# `project:` field of lessons.
+project = "openclaw-security-monitor"
+
+# GitHub repository as owner/name.
+repo = "adibirzu/openclaw-security-monitor"
+
+# Branch that PRs target and that checks diff against (e.g. main, prelive).
+base_branch = "main"
+
+# Full commit SHA of the harness-library revision this project is pinned to.
+# Bump only via a PR in this project that passes the full gate.
+harness_pin = "ccb245a289bd34219ad12093c8f474cda0adee97"
+
+# Command that runs the project's full suite (the gate runs it on the exact head SHA).
+# Fill in before the first stream, e.g. "npm run test:all".
+suite_command = "bash tests/run.sh"
+
+# Command that runs lint/typecheck only (fast pre-commit check).
+lint_command = "shellcheck -S error -e SC1090,SC1091 scripts/scan.sh scripts/remediate.sh scripts/clawhub-scan.sh scripts/update-ioc.sh scripts/network-check.sh scripts/dashboard.sh scripts/telegram-setup.sh scripts/daily-scan-cron.sh tests/*.sh && node --check dashboard/server.js"
+
+# Paths agents must never write, as extended regular expressions (ERE) matched against
+# repo-relative paths. Example: '^\.env\.example$'
+forbidden_paths = []
+
+# Optional portable POSIX ERE exceptions to forbidden_paths (no lookahead).
+# Example: ['^\.env\.example$']
+# forbidden_paths_allow = []
+
+# Extra forbidden identifiers for this project, added to the harness-wide list and checked
+# only on lines ADDED vs base_branch. List the identifiers' names or patterns, never secrets.
+forbidden_ids_extra = []
+
+# Key used in the `project:` field of lessons (normally the slug).
+lessons_project_key = "openclaw-security-monitor"
+
+# GitHub handles that approve changes to this file and to the domain overlay.
+owners = ["adibirzu"]
